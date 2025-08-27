@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jennifer Lynn Rivers — Therapist & Writer</title>
+  <meta name="description" content="Mental health therapist & writer in Oregon. Counseling insights, resources, and ways to connect." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #0b1020; --card: #121833; --muted: #8aa0ff; --ink: #e8ecff; --accent: #a7f3d0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; color: var(--ink); background: radial-gradient(1200px 600px at 10% 10%, #141a38 0, #0b1020 60%); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header { position: sticky; top: 0; backdrop-filter: blur(8px); background: rgba(10, 15, 35, .6); border-bottom: 1px solid rgba(138,160,255,.12); }
+    .wrap { max-width: 1100px; padding: 0 20px; margin: 0 auto; }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+    .brand { font-weight: 800; letter-spacing: .4px; }
+    .menu { display: flex; gap: 18px; font-weight: 600; font-size: 0.95rem; }
+    .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 28px; align-items: center; padding: 72px 0; }
+    .badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 24px; background: rgba(167,243,208,.12); color: var(--accent); font-weight: 700; font-size: .78rem; border: 1px solid rgba(167,243,208,.35); }
+    h1 { font-size: clamp(2rem, 4.6vw, 3.8rem); line-height: 1.05; margin: 14px 0 18px; }
+    p.lead { font-size: clamp(1rem, 2vw, 1.2rem); color: #cad3ff; }
+    .cta { display: flex; gap: 12px; margin-top: 18px; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 16px; border-radius: 14px; font-weight: 700; border: 1px solid transparent; }
+    .btn.primary { background: linear-gradient(135deg, #6ee7b7, #93c5fd); color: #0b1020; }
+    .btn.secondary { background: rgba(138,160,255,.12); color: var(--ink); border-color: rgba(138,160,255,.25); }
+    .cardgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 14px 0; }
+    .card { background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02)); border: 1px solid rgba(138,160,255,.18); border-radius: 18px; padding: 18px; }
+    .card h3 { margin: 10px 0 6px; font-size: 1.05rem; }
+    .section { padding: 48px 0; }
+    .pill { display:inline-block; padding:6px 10px; border-radius:999px; background:rgba(138,160,255,.12); color:#cdd6ff; border:1px solid rgba(138,160,255,.25); font-size:.8rem; }
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .kicker { color: var(--muted); font-weight: 800; letter-spacing: .18em; font-size: .76rem; text-transform: uppercase; }
+    .list { margin: 0; padding-left: 18px; color: #cad3ff; }
+    .contactbox { background: linear-gradient(180deg, rgba(167,243,208,.12), rgba(138,160,255,.12)); border: 1px solid rgba(167,243,208,.35); border-radius: 16px; padding: 18px; }
+    footer { border-top: 1px solid rgba(138,160,255,.12); padding: 20px 0 60px; color: #a8b3ff; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding: 44px 0; }
+      .cardgrid { grid-template-columns: 1fr; }
+      .about { grid-template-columns: 1fr; }
+      .menu { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Jennifer Rivers</div>
+      <nav class="menu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <span class="badge">Mental Health • Counseling • Writing</span>
+        <h1>Helping people steady their nervous systems and heal.</h1>
+        <p class="lead">I'm Jennifer Lynn Rivers, a mental health therapist in Oregon. On this site you'll find my professional background, resources I recommend, and ways to connect.</p>
+        <div class="cta">
+          <a class="btn primary" href="#contact">Book a consult</a>
+          <a class="btn secondary" href="#writing">Read my writing</a>
+        </div>
+      </div>
+      <div>
+        <div class="card">
+          <p class="kicker">Quick links</p>
+          <div class="cardgrid">
+            <div class="card"><h3>Resume / CV</h3><p>Overview of training, roles, and specialties.</p><p><a href="#">Download PDF</a></p></div>
+            <div class="card"><h3>Resources</h3><p>Evidence‑based handouts and book lists for clients.</p><p><a href="#">Browse</a></p></div>
+            <div class="card"><h3>Contact</h3><p>Reach out for collaboration, counseling, or writing.</p><p><a href="#contact">Get in touch</a></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <p class="kicker">About</p>
+      <div class="about">
+        <div class="card">
+          <h2>Hi, I'm Jennifer.</h2>
+          <p>I’m a therapist with experience at Polk County Behavioral Health, focused on nervous‑system informed care and practical recovery strategies. I'm also a writer who enjoys translating research into accessible guides.</p>
+          <ul class="list">
+            <li>MA, Clinical Mental Health Counseling</li>
+            <li>Trauma‑informed, evidence‑based approaches</li>
+            <li>Community mental health & crisis experience</li>
+          </ul>
+        </div>
+        <div class="card contactbox">
+          <h3>Availability</h3>
+          <p>Currently exploring part‑time/consulting opportunities while completing licensure.</p>
+          <p class="pill">Oregon • Remote friendly</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <p class="kicker">Services</p>
+      <div class="cardgrid">
+        <div class="card">
+          <h3>Counseling</h3>
+          <p>Support grounded in stabilization, gentle pacing, and skills for day‑to‑day function.</p>
+        </div>
+        <div class="card">
+          <h3>Writing</h3>
+          <p>Articles, guides, and resources on nervous system regulation and recovery.</p>
+        </div>
+        <div class="card">
+          <h3>Speaking</h3>
+          <p>Workshops/webinars for clinics or community groups.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing" class="section">
+      <p class="kicker">Writing</p>
+      <div class="card">
+        <p>Post #1 — <em>Coming soon.</em> You can link out to Medium/Substack or host posts right here.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <p class="kicker">Contact</p>
+      <div class="card">
+        <p>Email: <a href="mailto:hello@jenniferlynnrivers.com">hello@jenniferlynnrivers.com</a></p>
+        <p>Social: <a href="#">LinkedIn</a> • <a href="#">Medium</a></p>
+        <p style="opacity:.8;font-size:.9rem">Tip: You can wire this form to Formspree or Cloudflare Workers later if you want an in‑page contact form.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <small>© <span id="y"></span> Jennifer Lynn Rivers • All rights reserved</small>
+    </div>
+  </footer>
+
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
